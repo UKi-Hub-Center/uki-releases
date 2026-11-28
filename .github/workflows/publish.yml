@@ -73,6 +73,8 @@ jobs:
       # of the tree is what makes that structural rather than a rule someone
       # has to remember. (uki-tutor-ui's probeUrl is the public marketing
       # domain, so it is fine to commit directly in repos.json.)
+      # UKI_WHITEBOARD_RELAY_PROBE_URL is the same indirection for the
+      # whiteboard relay's /health, for the same reason.
       #
       # An unset probe URL is not a failure: the banner renders "status
       # unknown" and the page still publishes, same as any probe that times
@@ -89,6 +91,7 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.UKI_RELEASES_READ_PAT }}
           UKI_TUTOR_SERVICE_PROBE_URL: ${{ secrets.UKI_TUTOR_SERVICE_PROBE_URL }}
+          UKI_WHITEBOARD_RELAY_PROBE_URL: ${{ secrets.UKI_WHITEBOARD_RELAY_PROBE_URL }}
         run: node scripts/build.mjs
 
       - uses: actions/upload-pages-artifact@v5

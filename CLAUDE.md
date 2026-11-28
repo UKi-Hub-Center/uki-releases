@@ -7,7 +7,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 A ~700-line static-site generator that publishes the UKi-Tutor platform's public
 release-notes page to GitHub Pages (https://uki-hub-center.github.io/uki-releases/).
 It contains **no product source code**. Everything it publishes is read at build
-time from the GitHub Releases of three private product repos named in `repos.json`.
+time from the GitHub Releases of the four private product repos named in `repos.json`.
 
 It exists as its own repository because GitHub Pages cannot publish from a private
 repo on the org's Free plan, and every product repo is private. **This is the one
@@ -108,6 +108,9 @@ Secrets:
   endpoint is publicly invocable), but it is an internal address the page
   itself must never print, so `repos.json` names the *variable* and the
   value arrives only at build time from this secret.
+- `UKI_WHITEBOARD_RELAY_PROBE_URL` (this repo): the same indirection for the
+  whiteboard relay's `/health`, which lessons depend on, so its banner carries
+  a status dot like the API's.
 - There is deliberately no `UKI_ADMIN_SERVICE_PROBE_URL`. The admin service's
   `repos.json` entry has no `probeUrl`/`probeUrlEnv` at all — its banner
   shows a version with no status dot, by decision: a public liveness signal
