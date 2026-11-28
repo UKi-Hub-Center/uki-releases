@@ -23,7 +23,7 @@ import {
 import { escapeHtml, renderPage } from './render.mjs'
 
 const OWNER = 'UKi-Hub-Center'
-const REPOS = ['uki-tutor-ui', 'uki-tutor-service', 'uki-admin-service']
+const REPOS = ['uki-tutor-ui', 'uki-tutor-service', 'uki-admin-service', 'uki-whiteboard-relay']
 const strip = md => stripPrivateLinks(md, OWNER, REPOS)
 
 test('demotes a commit link into a private repo to plain text', () => {

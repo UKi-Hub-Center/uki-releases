@@ -19,6 +19,12 @@
       "name": "uki-admin-service",
       "title": "Admin",
       "blurb": "Go backend + admin panel"
+    },
+    {
+      "name": "uki-whiteboard-relay",
+      "title": "Lesson whiteboard",
+      "blurb": "Go real-time relay",
+      "probeUrlEnv": "UKI_WHITEBOARD_RELAY_PROBE_URL"
     }
   ]
 }
