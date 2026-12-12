@@ -7,7 +7,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 A ~700-line static-site generator that publishes the UKi-Tutor platform's public
 release-notes page to GitHub Pages (https://uki-hub-center.github.io/uki-releases/).
 It contains **no product source code**. Everything it publishes is read at build
-time from the GitHub Releases of the four private product repos named in `repos.json`.
+time from the GitHub Releases of the private product repos named in `repos.json`.
 
 It exists as its own repository because GitHub Pages cannot publish from a private
 repo on the org's Free plan, and every product repo is private. **This is the one

@@ -25,6 +25,11 @@
       "title": "Lesson whiteboard",
       "blurb": "Go real-time relay",
       "probeUrlEnv": "UKI_WHITEBOARD_RELAY_PROBE_URL"
+    },
+    {
+      "name": "uki-call-reports",
+      "title": "Call reports",
+      "blurb": "Go service: a report after every lesson call"
     }
   ]
 }
