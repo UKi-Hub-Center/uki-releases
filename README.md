@@ -77,6 +77,7 @@ read, so it carries no supply-chain surface.
 |---|---|---|
 | `UKI_RELEASES_READ_PAT` | this repo | fine-grained, Contents: Read-only **and Deployments: Read** on the repos in `repos.json` |
 | `UKI_TUTOR_SERVICE_PROBE_URL` | this repo | the API's health-check URL, read via `repos.json`'s `probeUrlEnv` |
+| `UKI_WHITEBOARD_RELAY_PROBE_URL` | this repo | the whiteboard relay's `/health` URL, read the same way |
 
 The product repositories hold no token for this repository. Each one's
 `release.yml` mints a short-lived GitHub App installation token per run (the
